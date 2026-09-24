@@ -1,0 +1,239 @@
+{
+  "kind": "STATIC_SOURCE_IMPORT_NO_LEAN",
+  "entry": "P005",
+  "created_utc": "2026-09-24T18:49:02.529463+00:00",
+  "declaration": "RAFInteriorRealizability.cplusThree_realizable_iff_card_le_four",
+  "registry_wrapper": "RAFInteriorRealizability.palomar_cplusThree_threshold",
+  "delivery": "E:\\Erdos Problems\\problem_workspaces\\RAF_interior_operator_realizability\\P005_PROBLEM10_DELIVERY.md",
+  "research_receipt": "E:\\Erdos Problems\\problem_workspaces\\RAF_interior_operator_realizability\u000berification\\CPlusThreeFiveGraph.verify.json",
+  "research_receipt_sha256": "cc846645b05b207d3c7e0843129be8d5a0b4ec0ef46ce8ae7823a99aac182f44",
+  "research_toolchain": "leanprover/lean4:v4.30.0",
+  "research_lake_manifest_sha256": "a8df0b606ec258561c226df89856884be433c19b49fb0a27335d69bb2b6e9fac",
+  "research_verified": true,
+  "target_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "target_lake_manifest_sha256": "55fc50a5113a34e1c25ea37ebf7e9b4348e034659e1398662052237fbb351c81",
+  "closure_modules": 27,
+  "newly_copied": 8,
+  "existing_unchanged": 19,
+  "overwrote_existing_files": false,
+  "lean_executed": false,
+  "note": "All 27 receipt modules match the research source and this repository byte-for-byte. The 8 new modules were copied without modification. The research receipt is Lean 4.30 evidence only; target-toolchain compilation, Comparator and kernel checks of the new Registry wrapper are pending.",
+  "modules": [
+    {
+      "module": "proofs.RAF.Core.CRS",
+      "receipt_sha256": "a29ce062933a0afa453087fd0f99ae1ada91bc5cf8e8e931651668462bc17e9b",
+      "erdos_sha256": "a29ce062933a0afa453087fd0f99ae1ada91bc5cf8e8e931651668462bc17e9b",
+      "submission_sha256": "a29ce062933a0afa453087fd0f99ae1ada91bc5cf8e8e931651668462bc17e9b",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAF.Core.Closure",
+      "receipt_sha256": "75f7f6f374a5a518abcb816810c49da3230555bd1ceeaba66da274d8fa5a55cd",
+      "erdos_sha256": "75f7f6f374a5a518abcb816810c49da3230555bd1ceeaba66da274d8fa5a55cd",
+      "submission_sha256": "75f7f6f374a5a518abcb816810c49da3230555bd1ceeaba66da274d8fa5a55cd",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAF.Core.RAF",
+      "receipt_sha256": "496bffe46aee90f04b2db939d546039faea4010af9569238312da681f7d18727",
+      "erdos_sha256": "496bffe46aee90f04b2db939d546039faea4010af9569238312da681f7d18727",
+      "submission_sha256": "496bffe46aee90f04b2db939d546039faea4010af9569238312da681f7d18727",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAF.Frankl.Semantics",
+      "receipt_sha256": "eb5c8597af04e737512b514cc975fb170f0011e4fe9605cfd8fbdbe928385b22",
+      "erdos_sha256": "eb5c8597af04e737512b514cc975fb170f0011e4fe9605cfd8fbdbe928385b22",
+      "submission_sha256": "eb5c8597af04e737512b514cc975fb170f0011e4fe9605cfd8fbdbe928385b22",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAF.Frankl.Antimatroid",
+      "receipt_sha256": "e5488cd5aec52f481291569c7e9d2ddd7ef36c7d06df3f83a6b0dfb004536287",
+      "erdos_sha256": "e5488cd5aec52f481291569c7e9d2ddd7ef36c7d06df3f83a6b0dfb004536287",
+      "submission_sha256": "e5488cd5aec52f481291569c7e9d2ddd7ef36c7d06df3f83a6b0dfb004536287",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAF.Core.Seed",
+      "receipt_sha256": "d33c074d150b938a412acad5851e241bbb63912f3c2c2583fdc19fc326500e8c",
+      "erdos_sha256": "d33c074d150b938a412acad5851e241bbb63912f3c2c2583fdc19fc326500e8c",
+      "submission_sha256": "d33c074d150b938a412acad5851e241bbb63912f3c2c2583fdc19fc326500e8c",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAF.Frankl.Toggle",
+      "receipt_sha256": "ba2734e853b4931835d01fa4f66d01a1580833389c611a149583d1a6e42a4398",
+      "erdos_sha256": "ba2734e853b4931835d01fa4f66d01a1580833389c611a149583d1a6e42a4398",
+      "submission_sha256": "ba2734e853b4931835d01fa4f66d01a1580833389c611a149583d1a6e42a4398",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAF.Frankl.PairGadget",
+      "receipt_sha256": "e7a31f2abd72c66f2be5808d1621df0e3a05c4f4021a304d49bca00ae5006aee",
+      "erdos_sha256": "e7a31f2abd72c66f2be5808d1621df0e3a05c4f4021a304d49bca00ae5006aee",
+      "submission_sha256": "e7a31f2abd72c66f2be5808d1621df0e3a05c4f4021a304d49bca00ae5006aee",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.Basic",
+      "receipt_sha256": "31c45885652edc9c8c9b6c9094a5dd0b41c9aedf0b3a9cecaac261dcb01c538c",
+      "erdos_sha256": "31c45885652edc9c8c9b6c9094a5dd0b41c9aedf0b3a9cecaac261dcb01c538c",
+      "submission_sha256": "31c45885652edc9c8c9b6c9094a5dd0b41c9aedf0b3a9cecaac261dcb01c538c",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.Realizable",
+      "receipt_sha256": "6c54342f23b3f12b5246a28a01818111271415d52ca0d4166edce95205bea339",
+      "erdos_sha256": "6c54342f23b3f12b5246a28a01818111271415d52ca0d4166edce95205bea339",
+      "submission_sha256": "6c54342f23b3f12b5246a28a01818111271415d52ca0d4166edce95205bea339",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.PredSupport",
+      "receipt_sha256": "46412d8455e5c4b239013647b4aeab55551ec43a9beea55acc300dcddedce339",
+      "erdos_sha256": "46412d8455e5c4b239013647b4aeab55551ec43a9beea55acc300dcddedce339",
+      "submission_sha256": "46412d8455e5c4b239013647b4aeab55551ec43a9beea55acc300dcddedce339",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.Necessity",
+      "receipt_sha256": "60502cf6f160a92d37634b77c63a4ecef51391654a9c0704eb6de35e462c60d5",
+      "erdos_sha256": "60502cf6f160a92d37634b77c63a4ecef51391654a9c0704eb6de35e462c60d5",
+      "submission_sha256": "60502cf6f160a92d37634b77c63a4ecef51391654a9c0704eb6de35e462c60d5",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.FoodSupportCertificate",
+      "receipt_sha256": "11c564e6b394c6cccffc958a0384fafd3dcfae99aca2bd1caa9f6105b2b5a818",
+      "erdos_sha256": "11c564e6b394c6cccffc958a0384fafd3dcfae99aca2bd1caa9f6105b2b5a818",
+      "submission_sha256": "11c564e6b394c6cccffc958a0384fafd3dcfae99aca2bd1caa9f6105b2b5a818",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.MarkerSource",
+      "receipt_sha256": "cedd7510ace200252396e32d4dd5e2c48751b6197f4daba2739c032dca3b2121",
+      "erdos_sha256": "cedd7510ace200252396e32d4dd5e2c48751b6197f4daba2739c032dca3b2121",
+      "submission_sha256": "cedd7510ace200252396e32d4dd5e2c48751b6197f4daba2739c032dca3b2121",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.MarkerProvenance",
+      "receipt_sha256": "85839380764deed449cdd6d0537dbde0b6a59f732a4ff3adc4ed10f288608934",
+      "erdos_sha256": "85839380764deed449cdd6d0537dbde0b6a59f732a4ff3adc4ed10f288608934",
+      "submission_sha256": "85839380764deed449cdd6d0537dbde0b6a59f732a4ff3adc4ed10f288608934",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.AntimatroidRealization",
+      "receipt_sha256": "ba804e106996c30b786eee8bc05ddf092c6edd07ee078b20dcab15580c6ed5bc",
+      "erdos_sha256": "ba804e106996c30b786eee8bc05ddf092c6edd07ee078b20dcab15580c6ed5bc",
+      "submission_sha256": "ba804e106996c30b786eee8bc05ddf092c6edd07ee078b20dcab15580c6ed5bc",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.CatalysisRealization",
+      "receipt_sha256": "21be96c8d52eaef3c9ad468fc4e2e80526942c5d420617bc147c713fe0b69796",
+      "erdos_sha256": "21be96c8d52eaef3c9ad468fc4e2e80526942c5d420617bc147c713fe0b69796",
+      "submission_sha256": "21be96c8d52eaef3c9ad468fc4e2e80526942c5d420617bc147c713fe0b69796",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.Characterization",
+      "receipt_sha256": "03694ab05e2542b1d2df46807369904b928155ba4dc90fdb6454cc86049ff5f1",
+      "erdos_sha256": "03694ab05e2542b1d2df46807369904b928155ba4dc90fdb6454cc86049ff5f1",
+      "submission_sha256": "03694ab05e2542b1d2df46807369904b928155ba4dc90fdb6454cc86049ff5f1",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.Main",
+      "receipt_sha256": "858de7bf29f4f1bcf0422229ac7942c89d89e801638337e6988be3a450f7996b",
+      "erdos_sha256": "858de7bf29f4f1bcf0422229ac7942c89d89e801638337e6988be3a450f7996b",
+      "submission_sha256": "858de7bf29f4f1bcf0422229ac7942c89d89e801638337e6988be3a450f7996b",
+      "match": true,
+      "newly_copied": false
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.CPlusThreeSeeds",
+      "receipt_sha256": "d28c24542616d5c19f3f3da430c5fb40ad1d433d6c030ecd5ceb959eab99f04b",
+      "erdos_sha256": "d28c24542616d5c19f3f3da430c5fb40ad1d433d6c030ecd5ceb959eab99f04b",
+      "submission_sha256": "d28c24542616d5c19f3f3da430c5fb40ad1d433d6c030ecd5ceb959eab99f04b",
+      "match": true,
+      "newly_copied": true
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.CPlusThreeRestriction",
+      "receipt_sha256": "6ab6bfb0bc82d02fc1d34c081d505281867bf0b2abbfc4deb56cb343bd5ec3a6",
+      "erdos_sha256": "6ab6bfb0bc82d02fc1d34c081d505281867bf0b2abbfc4deb56cb343bd5ec3a6",
+      "submission_sha256": "6ab6bfb0bc82d02fc1d34c081d505281867bf0b2abbfc4deb56cb343bd5ec3a6",
+      "match": true,
+      "newly_copied": true
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.CPlusThreeFourSeed",
+      "receipt_sha256": "a77c0094652dc3eebbc315ffc8c4452e0ebcfd3ee1170b96fab191d30ddf19af",
+      "erdos_sha256": "a77c0094652dc3eebbc315ffc8c4452e0ebcfd3ee1170b96fab191d30ddf19af",
+      "submission_sha256": "a77c0094652dc3eebbc315ffc8c4452e0ebcfd3ee1170b96fab191d30ddf19af",
+      "match": true,
+      "newly_copied": true
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.CPlusThreeSmall",
+      "receipt_sha256": "3f0143b409c49cd0b08d9f88d928c8c9d288748b7254231cfb0d1e645a5be5fe",
+      "erdos_sha256": "3f0143b409c49cd0b08d9f88d928c8c9d288748b7254231cfb0d1e645a5be5fe",
+      "submission_sha256": "3f0143b409c49cd0b08d9f88d928c8c9d288748b7254231cfb0d1e645a5be5fe",
+      "match": true,
+      "newly_copied": true
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.CPlusThreeTransport",
+      "receipt_sha256": "951308e880af5ce4a1ddab58c2a1daa82ca4a545bb5c19389fa4c2c04ff297ca",
+      "erdos_sha256": "951308e880af5ce4a1ddab58c2a1daa82ca4a545bb5c19389fa4c2c04ff297ca",
+      "submission_sha256": "951308e880af5ce4a1ddab58c2a1daa82ca4a545bb5c19389fa4c2c04ff297ca",
+      "match": true,
+      "newly_copied": true
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.CPlusThreeFourSubset",
+      "receipt_sha256": "5a38c5d780f3d7923e25e03553da158903c674056c1b2ae85f089c4986989b60",
+      "erdos_sha256": "5a38c5d780f3d7923e25e03553da158903c674056c1b2ae85f089c4986989b60",
+      "submission_sha256": "5a38c5d780f3d7923e25e03553da158903c674056c1b2ae85f089c4986989b60",
+      "match": true,
+      "newly_copied": true
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.CPlusThreeSeedBound",
+      "receipt_sha256": "ac7750daddfce6e33530eff3ec00e034738deb768ea36d0191bc2f142fd4cc5d",
+      "erdos_sha256": "ac7750daddfce6e33530eff3ec00e034738deb768ea36d0191bc2f142fd4cc5d",
+      "submission_sha256": "ac7750daddfce6e33530eff3ec00e034738deb768ea36d0191bc2f142fd4cc5d",
+      "match": true,
+      "newly_copied": true
+    },
+    {
+      "module": "proofs.RAFInteriorRealizability.CPlusThreeFiveGraph",
+      "receipt_sha256": "c7751380b8569dfd6aba6909ad6365894989b10d35dd62ec5d394548c0932944",
+      "erdos_sha256": "c7751380b8569dfd6aba6909ad6365894989b10d35dd62ec5d394548c0932944",
+      "submission_sha256": "c7751380b8569dfd6aba6909ad6365894989b10d35dd62ec5d394548c0932944",
+      "match": true,
+      "newly_copied": true
+    }
+  ]
+}

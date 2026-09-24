@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Registry.P005.Challenge",
+  "solution_module": "Registry.P005.Solution",
+  "theorem_names": [
+    "RAFInteriorRealizability.palomar_same_ground_family_characterization",
+    "RAFInteriorRealizability.palomar_cplusThree_threshold"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

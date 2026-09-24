@@ -1,0 +1,25 @@
+{
+  "paper": "P005",
+  "problems": [
+    8,
+    10
+  ],
+  "historical_verification": "PASS",
+  "challenge": "EDITED_AFTER_STATEMENT_CHECK_NOT_RECHECKED",
+  "solution": "DRAFT_NOT_VERIFIED",
+  "target_compilation": "NOT_RUN",
+  "comparator": "NOT_RUN",
+  "independent_kernels": "NOT_RUN",
+  "statement_fidelity": "SOURCE_READ_AGENT_REVIEWED_VERIFICATION_PENDING",
+  "metadata_review": "AGENT_PREPARED",
+  "scope_gap": false,
+  "publication": "NOT_AUTHORIZED",
+  "submission": "NOT_AUTHORIZED",
+  "selected_declarations": [
+    "RAFInteriorRealizability.palomar_same_ground_family_characterization",
+    "RAFInteriorRealizability.palomar_cplusThree_threshold"
+  ],
+  "claim_evidence": "entries/P005/CLAIM-EVIDENCE.md",
+  "threshold_import": "preparation/P005-THRESHOLD-IMPORT.json",
+  "threshold_research_receipt": "STRICT_LEAN_4_30_RESEARCH_RECEIPT_NOT_TARGET"
+}

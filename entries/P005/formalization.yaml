@@ -1,0 +1,93 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Same-ground RAF realizability of finite interior operators and the four-reaction threshold for the empty-or-at-least-three family",
+    "description": "Which interior operators on the subsets of a finite set E are maxRAF operators of catalytic reaction systems whose reaction set is exactly E? An interior operator is represented by its family of fixed sets, a union-closed family containing the empty set. A same-ground realization is a system with one reaction per element of E, finitely many molecule types, a food set and a catalysis relation; it realizes the empty set together with its RAFs, the nonempty reaction sets whose reactants arise from food by iterated closure under the selected reactions and whose reactions are each catalysed by a molecule of that closure. Such a family has a same-ground realization if and only if it is the intersection of an accessible union-closed family A and a predecessor-support family. Here A contains the empty set, is closed under unions, and every nonempty member of A has an element whose removal leaves a member of A; the members of A need not cover E. A set S is supported by a predecessor map P on E when every element e of S has some element of S in P(e), loops allowed. The family consisting of the empty set and all subsets of size at least three has a same-ground realization if and only if E has at most four elements.",
+    "authors": [
+      "Michael Mislan"
+    ],
+    "responsible_maintainers": [
+      "Michael Mislan"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05B35",
+      "05C20"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Interior operators realizable by autocatalytic networks: an antimatroid characterization",
+      "authors": [
+        "Michael Mislan"
+      ],
+      "type": "paper",
+      "relationship": "formalizes",
+      "note": "Companion manuscript. The selected declarations correspond to Theorem 1.1 (restated as Theorem 3.1; main characterization, with Definition 2.8 for antimatroids) and Theorem 6.6 (the family of the empty set and all sets of size at least three is same-ground realizable iff |E| <= 4). The general bound of Corollary 6.5 is a conventional proof.",
+      "location": "papers/P005/paper.pdf"
+    },
+    {
+      "title": "Interior Operators and Their Relationship to Autocatalytic Networks",
+      "authors": [
+        "Mike Steel"
+      ],
+      "type": "article",
+      "relationship": "background",
+      "id": "doi:10.1007/s10441-023-09472-8",
+      "location": "Section 4 and Proposition 5; Acta Biotheoretica 71 (2023), article 21",
+      "note": "Section 4 poses the finite interior-operator RAF-realizability question (literature problem 8); Proposition 5 and the subsequent remarks show C3+ has no RAF realization for |E| >= 12 and give a four-reaction realization, leaving the exact threshold open (literature problem 10). https://doi.org/10.1007/s10441-023-09472-8"
+    }
+  ],
+  "status": {
+    "scope": "For every finite type E (universe u) with decidable equality. (1) palomar_same_ground_family_characterization: for every InteriorOperator E (UnionClosedData E: a Finset of Finsets of E containing the empty set and closed under binary union) psi, there exists a LiteralRealization W of E (a molecule type M : Type u with Fintype and DecidableEq, a CRS with reaction type exactly E, and a catalysis relation) such that for every S, S is in psi.family iff S = empty or IsRAF W.Q W.C S, if and only if there exist AntimatroidData A on E (union-closed, containing the empty set, and accessible: every nonempty member S has e in S with S.erase e a member; no covering condition) and a predecessor map P : E -> Finset E with psi.family = {S | S in A.family and PredSupported P S}, where PredSupported P S means every e in S has some u in S with u in P e. IsRAF is nonempty, food-generated through the iterated closure closureAt, and reflexively autocatalytic with catalysts drawn from that closure. (2) palomar_cplusThree_threshold: there exists a LiteralRealization W of E whose empty-or-RAF family equals {S | S = empty or 3 <= S.card} if and only if Fintype.card E <= 4; both directions are asserted and the realization is same-ground (reaction type exactly E). Equality of fixed families is equivalent to equality of the induced interior operators (sameGroundRAFRealizable_iff_fixedFamily).",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "tool_setup": "AI-assisted source migration, metadata preparation and statement packaging using Codex.",
+        "framework": "Codex",
+        "models": []
+      }
+    ],
+    "notes": "Historical tool/model provenance is not reconstructed or invented. The manuscript and preserved records contain available production disclosures. Current preparation does not constitute an independent human mathematical review."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "notes": "Source-reading claim review in entries/P005/CLAIM-EVIDENCE.md; threshold import record in preparation/P005-THRESHOLD-IMPORT.json. The companion PDF was rebuilt from the corrected canonical manuscript (attribution and formal-scope wording only; preparation record P005-threshold-pdf-attribution.json in the private preparation repository). The threshold has a strict Lean 4.30 research receipt; target Solution, Comparator and kernel verification of both declarations remain pending. Agent-assisted, not an independent human review."
+  },
+  "fidelity": {
+    "divergences": "Interior operators are represented by their finite union-closed fixed families containing the empty set (InteriorOperator := UnionClosedData); equality of fixed families is equivalent to equality of the induced operators. The theorems use literal food-generated, reflexively autocatalytic reaction sets defined by iterated closure (closureAt), on a reaction type that is exactly the given ground type E, with a finite molecule type in the same universe as E. AntimatroidData imposes the empty set, union closure and accessibility, without the additional requirement, used in some definitions of antimatroid, that every ground element occur in a feasible set; the manuscript's Definition 2.8 uses the same convention. The graph factor is encoded by a predecessor map P : E -> Finset E (u in P e is an arc u -> e; e in P e is a loop), matching the manuscript's C(D). The threshold theorem is stated as equality of the literal empty-or-RAF family with the empty-or-cardinality-at-least-three family, equivalent to same-ground realizability of Steel's operator psi_{C3+}; it is derived from cplusThree_realizable_iff_card_le_four. The manuscript's general-k counting bound (Corollary 6.5 in the included PDF: C_k+ realizable on E implies |E| <= k^2 - 2k + 2) and its other Section 6 corollaries are not among the selected declarations."
+  },
+  "alignment": {
+    "namespace": "RAFInteriorRealizability",
+    "statements": [
+      {
+        "source": "Manuscript Theorem 1.1; Steel (2023) Section 4 question",
+        "lean": "RAFInteriorRealizability.palomar_same_ground_family_characterization",
+        "module": "Registry.P005.Challenge",
+        "status": "proved",
+        "note": "Same-ground characterization via accessible union-closed family and predecessor support."
+      },
+      {
+        "source": "Manuscript Theorem 6.6; Steel (2023) Proposition 5 remarks",
+        "lean": "RAFInteriorRealizability.palomar_cplusThree_threshold",
+        "module": "Registry.P005.Challenge",
+        "status": "proved",
+        "note": "Exact threshold |E| <= 4 for C+3; the general-k counting bound is not included."
+      }
+    ]
+  }
+}
