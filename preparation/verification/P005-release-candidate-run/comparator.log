@@ -1,0 +1,80 @@
+Resolving dependencies
+Building Registry.P005.Challenge
+⚠ [737/737] Built Registry.P005.Challenge (2.2s)
+warning: Registry/P005/Challenge.lean:99:8: declaration uses `sorry`
+warning: Registry/P005/Challenge.lean:108:8: declaration uses `sorry`
+Build completed successfully (737 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, RAFInteriorRealizability.palomar_same_ground_family_characterization, RAFInteriorRealizability.palomar_cplusThree_threshold, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Registry.P005.Challenge
+Building Registry.P005.Solution
+✔ [8931/8958] Built proofs.RAF.Core.CRS (24s)
+✔ [8932/8958] Built proofs.RAF.Core.Closure (10s)
+✔ [8933/8958] Built proofs.RAF.Core.RAF (8.0s)
+✔ [8934/8958] Built proofs.RAF.Core.Seed (11s)
+✔ [8935/8958] Built proofs.RAF.Frankl.Semantics (11s)
+✔ [8936/8958] Built proofs.RAF.Frankl.Toggle (24s)
+✔ [8937/8958] Built proofs.RAF.Frankl.Antimatroid (24s)
+✔ [8938/8958] Built proofs.RAF.Frankl.PairGadget (13s)
+✔ [8939/8958] Built proofs.RAFInteriorRealizability.Basic (14s)
+✔ [8940/8958] Built proofs.RAFInteriorRealizability.Realizable (9.2s)
+✔ [8941/8958] Built proofs.RAFInteriorRealizability.PredSupport (8.4s)
+✔ [8942/8958] Built proofs.RAFInteriorRealizability.Necessity (7.8s)
+✔ [8943/8958] Built proofs.RAFInteriorRealizability.FoodSupportCertificate (7.4s)
+✔ [8944/8958] Built proofs.RAFInteriorRealizability.MarkerSource (7.2s)
+✔ [8945/8958] Built proofs.RAFInteriorRealizability.MarkerProvenance (13s)
+✔ [8946/8958] Built proofs.RAFInteriorRealizability.AntimatroidRealization (14s)
+✔ [8947/8958] Built proofs.RAFInteriorRealizability.CatalysisRealization (8.8s)
+✔ [8948/8958] Built proofs.RAFInteriorRealizability.Characterization (8.4s)
+✔ [8949/8958] Built proofs.RAFInteriorRealizability.Main (8.3s)
+✔ [8950/8958] Built proofs.RAFInteriorRealizability.CPlusThreeSeeds (7.9s)
+✔ [8951/8958] Built proofs.RAFInteriorRealizability.CPlusThreeRestriction (13s)
+✔ [8952/8958] Built proofs.RAFInteriorRealizability.CPlusThreeFourSeed (14s)
+✔ [8953/8958] Built proofs.RAFInteriorRealizability.CPlusThreeSmall (12s)
+✔ [8954/8958] Built proofs.RAFInteriorRealizability.CPlusThreeTransport (6.9s)
+✔ [8955/8958] Built proofs.RAFInteriorRealizability.CPlusThreeFourSubset (6.9s)
+✔ [8956/8958] Built proofs.RAFInteriorRealizability.CPlusThreeSeedBound (7.9s)
+✔ [8957/8958] Built proofs.RAFInteriorRealizability.CPlusThreeFiveGraph (24s)
+⚠ [8958/8958] Built Registry.P005.Solution (7.4s)
+warning: Registry/P005/Solution.lean:18:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Registry/P005/Solution.lean:19:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Registry/P005/Solution.lean:41:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Registry/P005/Solution.lean:42:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Build completed successfully (8958 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, RAFInteriorRealizability.palomar_same_ground_family_characterization, RAFInteriorRealizability.palomar_cplusThree_threshold, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Registry.P005.Solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 6766 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

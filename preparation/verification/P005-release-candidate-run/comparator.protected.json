@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Registry.P005.Challenge",
+  "solution_module": "Registry.P005.Solution",
+  "theorem_names": [
+    "RAFInteriorRealizability.palomar_same_ground_family_characterization",
+    "RAFInteriorRealizability.palomar_cplusThree_threshold"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/root/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/root/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/con-ron"
+    ]
+  }
+}
