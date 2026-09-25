@@ -22,10 +22,7 @@
   "claim_evidence": "entries/P005/CLAIM-EVIDENCE.md",
   "threshold_import": "preparation/P005-THRESHOLD-IMPORT.json",
   "threshold_research_receipt": "STRICT_LEAN_4_30_RESEARCH_RECEIPT_NOT_TARGET",
-  "target_repairs": "PREPARED_NOT_COMPILED",
-  "target_repair_records": [
-    "preparation/repairs/2026-09-25/MECHANICAL.json",
-    "preparation/repairs/2026-09-25/G1.json"
-  ],
+  "target_repairs": "BUILDS_LOCALLY_RECEIPT_PENDING",
+  "target_repair_records": [],
   "previous_target_run": "FAILED (preparation/verification/remaining-submit-ready)"
 }
