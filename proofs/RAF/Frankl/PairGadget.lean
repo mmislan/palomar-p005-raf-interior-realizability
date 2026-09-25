@@ -286,7 +286,7 @@ theorem alpha_mem_closureAt_one (D : UnionClosedData U)
     simp [Enabled, crs]
   change alpha i ∈
     if Enabled (crs D) {food} (producer i) then (crs D).outputs (producer i) else ∅
-  rw [if_pos henabled]
+  rw [ite_eq_left henabled]
   simp [crs]
 
 theorem marker_mem_closureAt_one (D : UnionClosedData U)
@@ -301,7 +301,7 @@ theorem marker_mem_closureAt_one (D : UnionClosedData U)
     simp [Enabled, crs]
   change marker i B ∈
     if Enabled (crs D) {food} (producer j) then (crs D).outputs (producer j) else ∅
-  rw [if_pos henabled]
+  rw [ite_eq_left henabled]
   simp [crs, hB, hjB]
 
 theorem gate_inputs_subset_closureAt_one (D : UnionClosedData U)
@@ -333,7 +333,7 @@ theorem beta_mem_closureAt_two (D : UnionClosedData U)
   change beta i ∈
     if Enabled (crs D) (closureAt (crs D) (encode A) 1) (gate i) then
       (crs D).outputs (gate i) else ∅
-  rw [if_pos henabled]
+  rw [ite_eq_left henabled]
   simp [crs]
 
 theorem encode_isRAF_of_fixed (D : UnionClosedData U)
@@ -436,7 +436,7 @@ theorem producer_frequency (D : UnionClosedData U) (i : U) :
     frequency (crs D) catalysis (producer i) =
       (D.family.filter fun A => i ∈ A).card := by
   classical
-  letI : DecidableEq (PairReaction U) := Classical.decEq _
+  let : DecidableEq (PairReaction U) := Classical.decEq _
   unfold frequency
   apply Finset.card_bij (fun S _ => decode S)
   · intro S hS
@@ -470,7 +470,7 @@ theorem gate_frequency (D : UnionClosedData U) (i : U) :
     frequency (crs D) catalysis (gate i) =
       (D.family.filter fun A => i ∈ A).card := by
   classical
-  letI : DecidableEq (PairReaction U) := Classical.decEq _
+  let : DecidableEq (PairReaction U) := Classical.decEq _
   unfold frequency
   apply Finset.card_bij (fun S _ => decode S)
   · intro S hS
@@ -597,7 +597,6 @@ theorem all_unionClosedFrankl_implies_all_rafFixedFrankl
     exact ⟨S, Finset.mem_erase.mpr ⟨hRAF.1.ne_empty, hFixed⟩⟩
   obtain ⟨r, hr⟩ := hAll R D hFamily
   refine ⟨r, ?_⟩
-  change (rafFamily Q C).card + 1 ≤ 2 * frequency Q C r
   rw [← fixedData_card Q C, ← fixedData_frequency Q C r]
   exact hr
 

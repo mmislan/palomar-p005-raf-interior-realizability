@@ -82,7 +82,7 @@ structure AntimatroidData (E : Type v) [DecidableEq E]
   accessible : ∀ {S}, S ∈ family → S.Nonempty →
     ∃ e ∈ S, S.erase e ∈ family
 
-variable {E : Type u} [Fintype E] [DecidableEq E]
+variable {E : Type v} [Fintype E] [DecidableEq E]
 
 def PredSupported (P : E → Finset E) (S : Finset E) : Prop :=
   ∀ e ∈ S, ∃ u ∈ S, u ∈ P e
