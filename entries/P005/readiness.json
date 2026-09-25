@@ -5,12 +5,12 @@
     10
   ],
   "historical_verification": "PASS",
-  "challenge": "EDITED_AFTER_STATEMENT_CHECK_NOT_RECHECKED",
+  "challenge": "LOCALLY_VERIFIED_TARGET",
   "solution": "LOCALLY_VERIFIED_TARGET",
   "target_compilation": "PASS",
   "comparator": "PASS",
   "independent_kernels": "PASS",
-  "statement_fidelity": "SOURCE_READ_AGENT_REVIEWED_VERIFICATION_PENDING",
+  "statement_fidelity": "SOURCE_READ_AGENT_REVIEWED",
   "metadata_review": "AGENT_PREPARED",
   "scope_gap": false,
   "publication": "NOT_AUTHORIZED",
@@ -26,5 +26,7 @@
   "target_repair_records": [],
   "previous_target_run": "FAILED (preparation/verification/remaining-submit-ready)",
   "verification_receipt": "preparation/verification/P005-release-candidate-run/result.json",
-  "verified_commit": "16248da56f9c175762946ff2bc6161b99319d810"
+  "verified_commit": "16248da56f9c175762946ff2bc6161b99319d810",
+  "cloud_check": "NOT_RUN",
+  "editorial_review": "NOT_RUN"
 }

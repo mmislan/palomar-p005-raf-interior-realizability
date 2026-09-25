@@ -4,7 +4,7 @@ Source-reading review dated 2026-09-24. No Lean was executed for this review.
 This is an agent-assisted reading of the statements, adapters and sources, not
 an independent human review.
 
-## 1. Same-ground family characterization (problem 8)
+## 1. Same-ground family characterization (problem 8 in the project literature index)
 
 Selected declaration:
 `RAFInteriorRealizability.palomar_same_ground_family_characterization`.
@@ -49,28 +49,19 @@ explicit small realizations. It does **not** formalize the manuscript's general
 proof and is not claimed by this entry.
 
 Import evidence: [P005-THRESHOLD-IMPORT.json](../../preparation/P005-THRESHOLD-IMPORT.json).
-All 27 modules of the research receipt's closure match the research source and
-this repository byte-for-byte; the 8 new `CPlusThree*` modules were copied
-unmodified. The research receipt is a strict Lean 4.30 warning-as-error
-compilation with axioms `propext`, `Classical.choice`, `Quot.sound`. It is not
-a target-toolchain (4.35.0-rc2) pass, and the new Registry wrapper has never
-been compiled.
+At the original import, all 27 modules matched the research receipt and source, including eight unmodified `CPlusThree*` modules. That receipt recorded a strict Lean 4.30 compilation. Subsequent target-toolchain repairs are covered by the local verification receipt below; the import record is historical evidence.
 
 ## Literature correspondence
 
 [Steel (2023), Acta Biotheoretica 71, article 21](https://doi.org/10.1007/s10441-023-09472-8)
 identifies finite interior operators with union-closed fixed families, asks
-which arise from RAF systems (problem 8), and shows C⁺₃ is not realizable once
+which arise from RAF systems (problem 8 in the project literature index), and shows C⁺₃ is not realizable once
 |E| ≥ 12 while exhibiting a four-reaction realization (Proposition 5 and the
-following remarks; problem 10 asks for the exact threshold). The companion
+following remarks; problem 10 in the project literature index concerns the exact threshold). The companion
 manuscript's Theorem 6.6 gives the exact threshold 4.
 
-## Evidence boundary
+## Verification evidence
 
-- The Challenge was edited on 2026-09-24 to add the threshold theorem, so the
-  previous statement-only check no longer applies to its current bytes.
-- Target Solution compilation, Comparator and kernel checks are pending for
-  both declarations.
-- The included companion PDF was rebuilt from the corrected canonical
-  manuscript; its Section 7.1 records the separately checked threshold proof
-  and states that the general bound of Corollary 6.5 is not formalized.
+The official local verification of commit 16248da56f9c175762946ff2bc6161b99319d810 completed on 2026-09-25 at 18:11 UTC: Solution compilation, exact Comparator comparison of both selected declarations, and con-ron, NanoDa and Lean kernel checks passed on Lean 4.35.0-rc2. The current candidate preserves every verified proof, Challenge, Comparator, toolchain and dependency file byte-for-byte; subsequent changes concern documentation and metadata. The Palomar cloud check and editorial review have not run for this candidate.
+
+[Local receipt](../../preparation/verification/P005-release-candidate-run/result.json). The companion PDF and all proof files are unchanged from the locally verified candidate. Its Section 7.1 records the separately checked threshold proof and the scope of the general bound of Corollary 6.5.
