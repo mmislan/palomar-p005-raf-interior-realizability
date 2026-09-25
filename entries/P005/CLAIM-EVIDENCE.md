@@ -54,6 +54,7 @@ At the original import, all 27 modules matched the research receipt and source, 
 ## Literature correspondence
 
 [Steel (2023), Acta Biotheoretica 71, article 21](https://doi.org/10.1007/s10441-023-09472-8)
+(preprint: [arXiv:2305.16714v4](https://arxiv.org/abs/2305.16714v4))
 identifies finite interior operators with union-closed fixed families, asks
 which arise from RAF systems (problem 8 in the project literature index), and shows C⁺₃ is not realizable once
 |E| ≥ 12 while exhibiting a four-reaction realization (Proposition 5 and the

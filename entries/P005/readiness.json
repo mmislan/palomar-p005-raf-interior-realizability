@@ -13,8 +13,8 @@
   "statement_fidelity": "SOURCE_READ_AGENT_REVIEWED",
   "metadata_review": "AGENT_PREPARED",
   "scope_gap": false,
-  "publication": "NOT_AUTHORIZED",
-  "submission": "NOT_AUTHORIZED",
+  "publication": "AUTHORIZED",
+  "submission": "AUTHORIZED_AFTER_EXACT_CLOUD_PASS",
   "selected_declarations": [
     "RAFInteriorRealizability.palomar_same_ground_family_characterization",
     "RAFInteriorRealizability.palomar_cplusThree_threshold"
